@@ -1,5 +1,8 @@
 ## Planning Tools
 
+* http://www.wayn.com/
+* http://www.visitacity.com/
+
 * ​http://triphobo.com 
 * ​http://tripomatic.com 
 * ​http://utrip.com 
