@@ -6,7 +6,7 @@
 * http://vertabelo.com
 * http://codemyui.com/
 * http://mailchimp.com
-* Hoi? Thao
+* http://customer.io
 * http://sumome.com
 * http://mixpanel.com
 * http://disqus.com
