@@ -1,7 +1,7 @@
 ## Planning Tools
-
-* http://www.wayn.com/
-* http://www.visitacity.com/
+* http://travelsmile.co
+* http://www.wayn.com
+* http://www.visitacity.com
 
 * ​http://triphobo.com 
 * ​http://tripomatic.com 
