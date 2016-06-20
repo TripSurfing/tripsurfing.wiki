@@ -1,4 +1,5 @@
 ## Planning Tools
+* https://trekeffect.com
 * http://travelsmile.co
 * http://www.wayn.com
 * http://www.visitacity.com
