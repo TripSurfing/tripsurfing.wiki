@@ -39,3 +39,4 @@
 * https://github.com/orthes/medium-editor-insert-plugin
 * http://fancybox.net/
 * http://parsleyjs.org/
+* http://howtox.com/medium-editor-clones-in-js/
