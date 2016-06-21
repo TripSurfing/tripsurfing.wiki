@@ -32,3 +32,10 @@
 * https://www.hotjar.com/tour
 * https://developers.intercom.io/
 * https://api.zopim.com/files/meshim/widget/controllers/LiveChatAPI-js.html
+
+## Plugin / JS / CSS
+* http://getbootstrap.com
+* http://github.hubspot.com/shepherd/
+* https://github.com/orthes/medium-editor-insert-plugin
+* http://fancybox.net/
+* http://parsleyjs.org/
