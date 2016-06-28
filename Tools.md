@@ -40,3 +40,5 @@
 * http://fancybox.net/
 * http://parsleyjs.org/
 * http://howtox.com/medium-editor-clones-in-js/
+* https://github.com/yabwe/medium-editor
+* https://github.com/ichord/At.js
