@@ -1,4 +1,6 @@
 ## Planning Tools
+* http://tourist.ly
+* http://trip.com
 * https://trekeffect.com
 * http://travelsmile.co
 * http://www.wayn.com
@@ -182,6 +184,7 @@ VNmese
 * http://vietsuntravel.com/
 * http://www.vinaracing.vn/
 * https://www.vnbooking.com/
+* http://vntrip.vn
 * http://vntour.com.vn/
 * http://www.vptour.com.vn/
 
