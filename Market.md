@@ -1,5 +1,5 @@
 #Reference 
-![tamsamsom](https://raw.githubusercontent.com/wiki/TripSurfing/tripsurfing/tamsamsom.png)
+[[tamsamsom.png]]
 https://www.quora.com/What-percentage-of-travelers-are-backpackers  
 http://www.forbes.com/sites/tanyamohn/2013/10/07/the-new-young-traveler-boom/#259ead9044a3  
 http://www.hospitalitynet.org/news/154000320/4065384.html  
