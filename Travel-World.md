@@ -1,4 +1,6 @@
 ## Planning Tools
+* http://triptuner.com/main/en/destination/halongbay.html#.V6_iNE197Dc
+* https://www.traveloka.com/en/
 * http://kenweego.com/en
 * http://www.routard.com/forum_message/2566100/connaissez_vous_des_agences_serieuses_et_efficaces.htm
 * http://bemyguest.com.sg
