@@ -1,4 +1,3 @@
-## Travel Blogs
 * http://angelakobliz.com
 * http://www.vishualization.com/
 * http://www.theexpeditioner.com/the-top-50-travel-blogs/
