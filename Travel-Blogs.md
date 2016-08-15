@@ -1,3 +1,4 @@
+* http://haroldtreen.com/travel/south-america/2016/07/27/six-months-of-backpacking/
 * http://angelakobliz.com
 * http://www.vishualization.com/
 * http://www.theexpeditioner.com/the-top-50-travel-blogs/
