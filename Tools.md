@@ -26,6 +26,8 @@
 ## UI & UX
 * http://invision.com
 * http://uxpin.com
+* https://material.google.com
+* http://www.goodui.org/
 
 ## Customer Support
 * https://qualaroo.com/
@@ -42,3 +44,4 @@
 * http://howtox.com/medium-editor-clones-in-js/
 * https://github.com/yabwe/medium-editor
 * https://github.com/ichord/At.js
+* https://facebook.github.io/react/docs/tutorial.html
