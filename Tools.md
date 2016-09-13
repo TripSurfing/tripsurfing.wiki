@@ -2,6 +2,9 @@
 * http://detoolbox.com
 * http://slicingpie.com
 * http://do.com
+* https://material.google.com
+* https://facebook.github.io/react/index.html
+* http://materializecss.com/
 
 ## Product
 * http://www.uplevo.com/get-started
